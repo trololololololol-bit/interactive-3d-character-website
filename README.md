@@ -11,9 +11,6 @@ Features:
 - Interactive camera controls
 - Real-time rendering in the browser using Three.js
 
-What I learned: 
-- Integrating Blender to Three.js
-- Creating and structuring a data-driven web application
 
 https://go.screenpal.com/watch/cO160hnutOm
 
